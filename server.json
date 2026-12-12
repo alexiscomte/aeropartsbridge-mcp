@@ -2,8 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.capit/aeropartsbridge",
   "title": "AeroPartsBridge.com",
-  "description": "AeroPartsBridge.com, place de marché de pièces aéronautiques : catalogue de références (PN), demandes de prix (RFQ), fiche fournisseur et ses PN, alertes, avec Jeanne, l'assistante du site. Connexion avec votre compte existant.",
+  "description": "AeroPartsBridge.com : pièces aéronautiques (PN), RFQ, fiche fournisseur et Jeanne.",
   "version": "1.0.0",
+  "repository": {"url": "https://github.com/alexiscomte/aeropartsbridge-mcp", "source": "github"},
   "websiteUrl": "https://aeropartsbridge.com",
   "remotes": [{ "type": "streamable-http", "url": "https://mcp-apb.capit.net/mcp" }]
 }
