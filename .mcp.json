@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "aeropartsbridge": { "type": "http", "url": "https://mcp-apb.capit.net/mcp" }
+  }
+}
