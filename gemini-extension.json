@@ -1,2 +1,10 @@
-{ "name": "aeropartsbridge", "version": "1.0.0", "description": "AeroPartsBridge.com : pièces aéronautiques (PN), demandes de prix (RFQ), fiche fournisseur, Jeanne.",
-  "mcpServers": { "aeropartsbridge": { "httpUrl": "https://mcp-apb.capit.net/mcp" } } }
+{
+  "name": "aeropartsbridge",
+  "version": "1.0.1",
+  "description": "AeroPartsBridge.com: B2B aviation & drone parts catalog (PN), AOG & RFQs, supplier/MRO profiles, and Jeanne.",
+  "mcpServers": {
+    "aeropartsbridge": {
+      "httpUrl": "https://mcp-apb.capit.net/mcp"
+    }
+  }
+}
